@@ -1,0 +1,163 @@
+/* General Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --text-dark: #111827;
+    --text-muted: #6b7280;
+    --bg-light: #f9fafb;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a.active { color: var(--primary); }
+
+.btn-signup {
+    background: var(--primary);
+    color: var(--white) !important;
+    padding: 0.6rem 1.5rem;
+    border-radius: 8px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    padding: 5rem 8%;
+    background: var(--bg-light);
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero-content { flex: 1; }
+.hero-content h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 1.5rem; }
+.hero-content p { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem; }
+
+.hero-image { flex: 1; }
+.hero-image img { width: 100%; border-radius: 20px; }
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #d1d5db;
+    padding: 0.9rem 2rem;
+    border-radius: 8px;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+
+/* Sections */
+.info-section { padding: 5rem 8%; text-align: center; }
+.info-section h2 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.subtitle { color: var(--text-muted); margin-bottom: 4rem; }
+
+.feature-container {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 4rem;
+    margin-bottom: 6rem;
+}
+
+.feature-container.reverse { flex-direction: row-reverse; }
+
+.feature-text { flex: 1; }
+.feature-text h3 { font-size: 1rem; margin-bottom: 1rem; }
+.check-list { list-style: none; margin-top: 1.5rem; }
+.check-list li::before { content: "✓ "; color: var(--primary); font-weight: bold; }
+
+.feature-card {
+    flex: 1;
+    height: 300px;
+    background: orange;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.feature-card.dark { background: #d1fae5; }
+.badge { background: white; padding: 10px 20px; border-radius: 50px; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+/* Auth Layout */
+.auth-body { background: var(--bg-light); }
+.auth-wrapper { display: flex; justify-content: center; padding: 4rem 1rem; }
+.auth-card { background: var(--white); padding: 2.5rem; border-radius: 12px; width: 100%; max-width: 450px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+.auth-card h2 { margin-bottom: 0.5rem; }
+.auth-card p { color: var(--text-muted); margin-bottom: 2rem; }
+
+.form-group { margin-bottom: 1.5rem; text-align: left; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+.form-group input { width: 100%; padding: 0.8rem; border: 1px solid #d1d5db; border-radius: 6px; }
+
+.full-btn { width: 100%; margin-top: 1rem; }
+.switch-text { text-align: center; margin-top: 1.5rem !important; }
+
+/* Footer */
+.footer { background: white; border-top: 1px solid #eee; padding: 4rem 8% 2rem; }
+.footer-top { display: flex; justify-content: space-between; margin-bottom: 3rem; }
+.footer-brand { max-width: 300px; }
+.footer-nav { display: flex; gap: 4rem; }
+.footer-col h4 { font-size: 0.8rem; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 1.5rem; }
+.footer-col a { display: block; text-decoration: none; color: var(--text-dark); margin-bottom: 0.8rem; }
+.footer-bottom { border-top: 1px solid #eee; padding-top: 2rem; text-align: left; font-size: 0.9rem; color: var(--text-muted); }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero, .feature-container { flex-direction: column; text-align: center; }
+    .hero-content h1 { font-size: 2.5rem; }
+    .footer-top { flex-direction: column; gap: 2rem; }
+}
